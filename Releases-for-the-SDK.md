@@ -19,18 +19,18 @@ Depending on the kind of change, there are two ways in which we release a new ve
   For example, if the latest label is `requires-1.2` and a new change in TodoMVC is made when SDK 1.4 is out, but the changes will continue to work in 1.2 and 1.3, then we'll move the `requires-1.2` label to point to the latest commit in master. All versions of the editor will automatically get the new release next time someone tries to load the TodoMVC sample.
 
   To reassign a tag we simply force-push the tag after you reassign it locally:
-  ```
-    # Ensure you are on the commit you want to release, e.g. tip of master
-    git checkout master
-  
-    # Delete the old tag
-    git tag -d requires-1.2
+  ```bash
+# Ensure you are on the commit you want to release, e.g. tip of master
+git checkout master
 
-    # Move it to the release commit
-    git tag requires-1.2
+# Delete the old tag
+git tag -d requires-1.2
 
-    # forces the tag to the new commit
-    git push origin +requires-1.2
+# Move it to the release commit
+git tag requires-1.2
+
+# forces the tag to the new commit
+git push origin +requires-1.2
   ```
 
   2. Require a new SDK
