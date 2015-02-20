@@ -1,10 +1,10 @@
-We use release labels to ship versions of this example in the SDK editor. A label provides a URL that lets the editor download a zip file with the contents of the example.
+We use release labels to ship versions of this sample in the Dart editor. A label provides a URL that lets the editor download a zip file with the contents of the sample.
 
 This page covers how we use these labels and what is our release process.
 
 ### Release labels
 
-Labels are named `requires-x.y` to indicate that a release is meant to work on multiple SDK versions (in this case any SDK after `x.y` up to the next release label). Because later digits are meant to be patches without new features, we (hopefully) shouldn't need labels like `requires-x.y.z+w`.
+Labels are named `requires-x.y` to indicate that a release is meant to work on multiple SDK versions (in this case any SDK after `x.y` up to the next release label). Because the smaller digits of the version are meant to be patches without new features, we (hopefully) shouldn't need labels like `requires-x.y.z+w`.
 
 Example: if we have both `requires-1.2` and `requires-1.7`, the version at `requires-1.2` should work for the SDK versions 1.2, 1.3, 1.4, 1.5, and 1.6, while `requires-1.7` will work for SDK 1.7 onwards.
 
